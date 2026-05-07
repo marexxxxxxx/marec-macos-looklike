@@ -1,16 +1,18 @@
-/* ===== macOS Dark Waybar ===== */
+/* ===== macOS Dark Waybar (überarbeitet) ===== */
 
-/* Farben direkt definiert, damit die Datei autark funktioniert */
+/* Farbdefinitionen */
 @define-color bg #1E1E1E;
 @define-color fg #FFFFFF;
 @define-color accent #007AFF;
 @define-color red #FF453A;
 @define-color yellow #FFD60A;
 @define-color green #30D158;
+@define-color solid-bg rgba(30, 30, 30, 0.92);
+@define-color menu-bg #2C2C2E;
 
-/* Hintergrund der gesamten Leiste – halbtransparent mit Blur */
+/* Leiste – jetzt 92 % deckend, immer noch mit Blur */
 #waybar {
-  background: rgba(30, 30, 30, 0.75);
+  background: @solid-bg;
   backdrop-filter: blur(12px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   font-family: "SF Pro Display", "Helvetica Neue", "Roboto", sans-serif;
@@ -19,7 +21,7 @@
   color: @fg;
 }
 
-/* Abstände und Standard-Look für alle Module */
+/* Grundstyles für Module */
 #clock,
 #battery,
 #cpu,
@@ -38,7 +40,7 @@
   transition: none;
 }
 
-/* Uhr etwas fetter */
+/* Uhr */
 #clock {
   font-weight: 600;
   margin-right: 6px;
@@ -62,4 +64,23 @@
 }
 #network.disconnected {
   color: @red;
+}
+
+/* ===== NEU: Menüs und Tooltips ===== */
+#waybar menu,
+#waybar tooltip {
+  background: @menu-bg;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  padding: 6px;
+  font-size: 12px;
+}
+
+#waybar tooltip label {
+  color: @fg;
+}
+
+/* Schatten für Tooltips */
+#waybar tooltip {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
 }
