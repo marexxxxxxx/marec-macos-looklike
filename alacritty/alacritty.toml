@@ -23,3 +23,7 @@
   magenta = '#FF6482'
   cyan    = '#70D7FF'
   white   = '#FFFFFF'
+
+[window]
+opacity = 0.85
+blur = true

@@ -20,3 +20,6 @@ palette = 12=#0A84FF
 palette = 13=#FF6482
 palette = 14=#70D7FF
 palette = 15=#FFFFFF
+
+background-opacity = 0.85
+background-blur-radius = 20
