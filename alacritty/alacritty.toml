@@ -1,0 +1,25 @@
+# macOS Dark – Alacritty Colors
+[colors]
+  background = '#1E1E1E'
+  foreground = '#FFFFFF'
+  cursor = '#007AFF'
+
+[colors.normal]
+  black   = '#1E1E1E'
+  red     = '#FF453A'
+  green   = '#30D158'
+  yellow  = '#FFD60A'
+  blue    = '#007AFF'
+  magenta = '#FF375F'
+  cyan    = '#5AC8FA'
+  white   = '#FFFFFF'
+
+[colors.bright]
+  black   = '#2C2C2E'
+  red     = '#FF6961'
+  green   = '#30D158'
+  yellow  = '#FFD60A'
+  blue    = '#0A84FF'
+  magenta = '#FF6482'
+  cyan    = '#70D7FF'
+  white   = '#FFFFFF'

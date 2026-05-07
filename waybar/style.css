@@ -1,0 +1,65 @@
+/* ===== macOS Dark Waybar ===== */
+
+/* Farben direkt definiert, damit die Datei autark funktioniert */
+@define-color bg #1E1E1E;
+@define-color fg #FFFFFF;
+@define-color accent #007AFF;
+@define-color red #FF453A;
+@define-color yellow #FFD60A;
+@define-color green #30D158;
+
+/* Hintergrund der gesamten Leiste – halbtransparent mit Blur */
+#waybar {
+  background: rgba(30, 30, 30, 0.75);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: "SF Pro Display", "Helvetica Neue", "Roboto", sans-serif;
+  font-size: 12.5px;
+  min-height: 28px;
+  color: @fg;
+}
+
+/* Abstände und Standard-Look für alle Module */
+#clock,
+#battery,
+#cpu,
+#memory,
+#network,
+#pulseaudio,
+#tray,
+#backlight,
+#language,
+#custom-* {
+  padding: 0 10px;
+  margin: 0 3px;
+  border-radius: 4px;
+  color: @fg;
+  background: transparent;
+  transition: none;
+}
+
+/* Uhr etwas fetter */
+#clock {
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+/* Fenstertitel */
+#window {
+  font-weight: 500;
+  margin-left: 8px;
+}
+
+/* Statusabhängige Farben */
+#battery.charging {
+  color: @green;
+}
+#battery.warning:not(.charging) {
+  color: @yellow;
+}
+#battery.critical:not(.charging) {
+  color: @red;
+}
+#network.disconnected {
+  color: @red;
+}
