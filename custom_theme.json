@@ -1,0 +1,214 @@
+{
+  "name": "macOS Dark",
+  "created_at": "2025-10-14T16:21:09.326661916+00:00",
+  "modified_at": "2025-10-15T08:27:37.078855263+00:00",
+  "apps": {
+    "alacritty": {
+      "colors": {
+        "bright": {
+          "black": "#2C2C2E",
+          "blue": "#0A84FF",
+          "cyan": "#70D7FF",
+          "green": "#30D158",
+          "magenta": "#FF6482",
+          "red": "#FF6961",
+          "white": "#FFFFFF",
+          "yellow": "#FFD60A"
+        },
+        "cursor": {
+          "text": "#201617"
+        },
+        "normal": {
+          "black": "#1E1E1E",
+          "blue": "#007AFF",
+          "cyan": "#5AC8FA",
+          "green": "#30D158",
+          "magenta": "#FF375F",
+          "red": "#FF453A",
+          "white": "#FFFFFF",
+          "yellow": "#FFD60A"
+        },
+        "primary": {
+          "background": "#1E1E1E",
+          "dim_foreground": "#503131",
+          "foreground": "#FFFFFF"
+        },
+        "selection": {
+          "background": "#0A84FF"
+        }
+      },
+      "font": {
+        "size": 12
+      },
+      "window": {
+        "padding": {
+          "x": 12,
+          "y": 12
+        }
+      }
+    },
+    "btop": {
+      "available_end": "#0A84FF",
+      "available_mid": "#5AC8FA",
+      "available_start": "#8a8a8d",
+      "cached_end": "#0A84FF",
+      "cached_mid": "#5AC8FA",
+      "cached_start": "#8a8a8d",
+      "colors": {
+        "basic": {
+          "hi_fg": "#007AFF",
+          "selected_bg": "#007AFF"
+        },
+        "cpu": {
+          "cpu_mid": "#007AFF"
+        },
+        "memory": {
+          "available_mid": "#007AFF",
+          "cached_mid": "#007AFF",
+          "cached_start": "#007AFF",
+          "free_mid": "#007AFF",
+          "used_mid": "#007AFF"
+        },
+        "network": {
+          "download_mid": "#007AFF",
+          "upload_mid": "#007AFF"
+        },
+        "temperature": {
+          "temp_mid": "#007AFF"
+        }
+      },
+      "cpu_box": "#8a8a8d",
+      "cpu_end": "#0A84FF",
+      "cpu_mid": "#5AC8FA",
+      "cpu_start": "#8a8a8d",
+      "div_line": "#8a8a8d",
+      "download_end": "#0A84FF",
+      "download_mid": "#5AC8FA",
+      "download_start": "#8a8a8d",
+      "free_end": "#0A84FF",
+      "free_mid": "#5AC8FA",
+      "free_start": "#8a8a8d",
+      "hi_fg": "#5AC8FA",
+      "inactive_fg": "#333333",
+      "main_bg": "",
+      "main_fg": "#EAEAEA",
+      "mem_box": "#8a8a8d",
+      "net_box": "#8a8a8d",
+      "proc_box": "#8a8a8d",
+      "proc_misc": "#8a8a8d",
+      "selected_bg": "#5AC8FA",
+      "selected_fg": "#EAEAEA",
+      "temp_end": "#0A84FF",
+      "temp_mid": "#5AC8FA",
+      "temp_start": "#8a8a8d",
+      "title": "#8a8a8d",
+      "upload_end": "#0A84FF",
+      "upload_mid": "#5AC8FA",
+      "upload_start": "#8a8a8d",
+      "used_end": "#0A84FF",
+      "used_mid": "#5AC8FA",
+      "used_start": "#8a8a8d"
+    },
+    "chromium": {},
+    "ghostty": {},
+    "hyprland": {
+      "active_border": "8A8A8D",
+      "decoration": {
+        "rounding": 16
+      },
+      "general": {
+        "active_border": "007AFF",
+        "border_size": 3,
+        "gaps_in": 2,
+        "gaps_out": 4,
+        "inactive_border": "2C2C2E"
+      }
+    },
+    "hyprlock": {
+      "check_color": "245,158,11,1.0",
+      "color": "12,12,12,1.0",
+      "font_color": "234,234,234,1.0",
+      "inner_color": "138,138,141,0.3",
+      "outer_color": "234,234,234,0.5"
+    },
+    "icons": {
+      "theme_name": "Yaru-blue"
+    },
+    "kitty": {},
+    "mako": {
+      "anchor": "top-right",
+      "background_color": "#1E1E1E",
+      "border_color": "#8A8A8D",
+      "border_size": 2,
+      "colors": {
+        "normal": {
+          "background_color": "#1E1E1E",
+          "border_color": "#007AFF",
+          "text_color": "#ffffff"
+        }
+      },
+      "default_timeout": 5000,
+      "font": "Liberation Sans 11",
+      "height": 110,
+      "max_icon_size": 32,
+      "outer_margin": 20,
+      "padding": 10,
+      "text_color": "#8a8a8d",
+      "width": 420
+    },
+    "neovim": {
+      "lazy": false,
+      "priority": 1000,
+      "theme_name": "tokyonight",
+      "theme_repo": "folke/tokyonight.nvim"
+    },
+    "swayosd": {
+      "background_color": "#1E1E1E",
+      "border_color": "#8A8A8D",
+      "image": "#8A8A8D",
+      "label": "#8A8A8D",
+      "progress": "#8A8A8D"
+    },
+    "vscode": {},
+    "walker": {
+      "background": "#121212",
+      "base": "#121212",
+      "border": "#EAEAEA88",
+      "colors": {
+        "background": "#2C2C2E",
+        "base": "#1E1E1E",
+        "border": "#007AFF",
+        "foreground": "#FFFFFF",
+        "selected_text": "#FFFFFF",
+        "text": "#ffffff"
+      },
+      "foreground": "#EAEAEA",
+      "selected_text": "#FFFFFF",
+      "text": "#EAEAEA"
+    },
+    "waybar": {
+      "background": "#1E1E1E",
+      "colors": {
+        "main": {
+          "background": "#1E1E1E",
+          "foreground": "#FFFFFF"
+        }
+      },
+      "foreground": "#8a8a8d"
+    }
+  },
+  "colors": {
+    "primary": {
+      "background": "#1E1E1E",
+      "foreground": "#FFFFFF"
+    },
+    "terminal": {
+      "red": "#FF453A",
+      "green": "#30D158",
+      "yellow": "#FFD60A",
+      "blue": "#007AFF",
+      "magenta": "#FF375F",
+      "cyan": "#5AC8FA"
+    }
+  }
+}
